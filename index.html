@@ -1,0 +1,576 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Neeraj Suhanda — Full-Stack Developer, Mobile Apps &amp; Odoo ERP</title>
+  <meta name="description" content="Freelance full-stack developer building React/Next.js websites, Expo React Native &amp; Flutter apps, Supabase MVPs, Django AI tools, and Odoo 18 ERP modules. Hire or buy ready-made source code." />
+  <meta property="og:title" content="Neeraj Suhanda — Freelance Developer &amp; Project Store" />
+  <meta property="og:description" content="Fast, production-ready websites, full-stack MVPs, mobile apps, and Odoo ERP systems. Direct WhatsApp booking and ready-made starter kits." />
+  <meta property="og:type" content="website" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="bg-glow bg-glow-1" aria-hidden="true"></div>
+  <div class="bg-glow bg-glow-2" aria-hidden="true"></div>
+  <div class="bg-grid" aria-hidden="true"></div>
+
+  <!-- Navbar -->
+  <header class="site-header" id="top">
+    <div class="container nav-inner">
+      <a href="#top" class="brand" aria-label="Neeraj Suhanda Home">
+        <span class="brand-mark">NS</span>
+        <span class="brand-text">Neeraj Suhanda</span>
+      </a>
+
+      <nav class="nav-links" aria-label="Primary navigation">
+        <a href="#services">Services</a>
+        <a href="#work">Work</a>
+        <a href="#store">Buy Projects</a>
+        <a href="#process">Process</a>
+        <a href="#contact">Contact</a>
+      </nav>
+
+      <div class="nav-actions">
+        <div class="currency-toggle" role="group" aria-label="Select pricing currency">
+          <button type="button" class="curr-btn active" data-currency="INR" aria-pressed="true">INR ₹</button>
+          <button type="button" class="curr-btn" data-currency="USD" aria-pressed="false">USD $</button>
+        </div>
+        <a class="btn btn-primary btn-sm wa-link" data-wa="Hi Neeraj! I saw your portfolio and would like to discuss a project." href="https://wa.me/919328310668" target="_blank" rel="noopener noreferrer">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.52 3.48A11.86 11.86 0 0 0 12.06 0C5.47 0 .11 5.36.11 11.95c0 2.11.55 4.17 1.6 5.99L0 24l6.23-1.63a11.93 11.93 0 0 0 5.82 1.48h.01c6.59 0 11.95-5.36 11.95-11.95 0-3.19-1.24-6.19-3.49-8.42zM12.06 21.8h-.01a9.9 9.9 0 0 1-5.04-1.38l-.36-.21-3.7.97.99-3.6-.23-.37a9.87 9.87 0 0 1-1.52-5.26c0-5.46 4.44-9.9 9.91-9.9 2.65 0 5.14 1.03 7.01 2.91a9.84 9.84 0 0 1 2.9 7.01c0 5.46-4.44 9.83-9.95 9.83zm5.43-7.4c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.16-.17.2-.35.22-.64.07-.3-.15-1.26-.46-2.39-1.48-.88-.79-1.48-1.76-1.65-2.06-.17-.3-.02-.46.13-.6.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.07-.15-.67-1.61-.92-2.2-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48 0 1.46 1.07 2.88 1.21 3.08.15.2 2.1 3.21 5.08 4.5.71.31 1.26.49 1.69.63.71.22 1.36.19 1.87.12.57-.08 1.76-.72 2.01-1.41.25-.7.25-1.29.17-1.42-.07-.12-.27-.2-.57-.35z"/></svg>
+          WhatsApp
+        </a>
+        <button class="menu-btn" id="menuToggle" type="button" aria-label="Toggle navigation menu" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+    <div class="mobile-menu" id="mobileMenu" hidden>
+      <a href="#services">Services</a>
+      <a href="#work">Selected Work</a>
+      <a href="#store">Buy Ready-Made Projects</a>
+      <a href="#process">How It Works</a>
+      <a href="#contact">Quick Inquiry</a>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <div class="status-pill">
+            <span class="pulse-dot"></span>
+            Available for freelance projects &amp; source-code licenses
+          </div>
+          <h1>I build web apps, mobile apps &amp; <span class="accent-gradient">Odoo ERP systems</span> that ship fast.</h1>
+          <p class="hero-sub">
+            Hi, I'm <strong>Neeraj Suhanda</strong> — a full-stack developer helping founders, local businesses, and agencies launch clean React/Next.js websites, Supabase MVPs, Expo &amp; Flutter mobile apps, Django AI tools, and custom Odoo 18 modules.
+          </p>
+          <div class="hero-ctas">
+            <a class="btn btn-primary btn-lg wa-link" data-wa="Hi Neeraj! I'd like to start a freelance project with you." href="https://wa.me/919328310668" target="_blank" rel="noopener noreferrer">
+              Start a Project on WhatsApp
+            </a>
+            <a class="btn btn-ghost btn-lg" href="#store">Browse Ready-Made Projects →</a>
+          </div>
+          <div class="hero-stats">
+            <div class="stat">
+              <strong>19+</strong>
+              <span>GitHub repositories</span>
+            </div>
+            <div class="stat">
+              <strong>End-to-End</strong>
+              <span>Web · Mobile · Backend</span>
+            </div>
+            <div class="stat">
+              <strong>INR &amp; USD</strong>
+              <span>UPI, Bank, Wise &amp; Payoneer</span>
+            </div>
+          </div>
+        </div>
+
+        <aside class="hero-card reveal">
+          <div class="hero-card-header">
+            <span class="mono-label">QUICK OVERVIEW</span>
+            <span class="badge badge-gold">Fast Turnaround</span>
+          </div>
+          <ul class="hero-list">
+            <li>
+              <span class="hero-list-title">Brand &amp; D2C Websites</span>
+              <span class="hero-list-meta" data-price-inr="From ₹14,999" data-price-usd="From $199">From ₹14,999</span>
+            </li>
+            <li>
+              <span class="hero-list-title">Django / Odoo 18 Modules</span>
+              <span class="hero-list-meta" data-price-inr="From ₹24,999" data-price-usd="From $329">From ₹24,999</span>
+            </li>
+            <li>
+              <span class="hero-list-title">Full-Stack MVP + Admin</span>
+              <span class="hero-list-meta" data-price-inr="From ₹49,999" data-price-usd="From $649">From ₹49,999</span>
+            </li>
+            <li>
+              <span class="hero-list-title">Ready-Made Starter Kits</span>
+              <span class="hero-list-meta" data-price-inr="From ₹1,299" data-price-usd="From $19">From ₹1,299</span>
+            </li>
+          </ul>
+          <div class="stack-pills">
+            <span>React / Next.js</span>
+            <span>TypeScript</span>
+            <span>Expo &amp; Flutter</span>
+            <span>Supabase</span>
+            <span>Firebase</span>
+            <span>Django</span>
+            <span>Odoo 18</span>
+          </div>
+          <a class="hero-card-link" href="https://github.com/neeraj-2212" target="_blank" rel="noopener noreferrer">
+            github.com/neeraj-2212 ↗
+          </a>
+        </aside>
+      </div>
+    </section>
+
+    <!-- Services -->
+    <section class="section" id="services">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="mono-label">01 / SERVICES</span>
+          <h2>Clear, fixed-scope packages. No guesswork.</h2>
+          <p>Switch INR / USD in the top bar. Every project includes clean source code, deployment help, and direct WhatsApp updates.</p>
+        </div>
+
+        <div class="cards-grid cards-3">
+          <article class="card service-card reveal">
+            <div class="card-top">
+              <span class="service-tag">FASTEST LAUNCH</span>
+              <span class="timeline">4–7 days</span>
+            </div>
+            <h3>Animated Brand &amp; D2C Website</h3>
+            <p class="card-desc">Sleek, high-converting React/Vite or Next.js website built to look sharp on every screen and convert visitors into inquiries.</p>
+            <div class="price-block">
+              <span class="price-prefix">Starting at</span>
+              <strong class="price-val" data-price-inr="₹14,999" data-price-usd="$199">₹14,999</strong>
+            </div>
+            <ul class="feature-list">
+              <li>Responsive UI + smooth GSAP / scroll motion</li>
+              <li>Product / service showcase &amp; WhatsApp CTA</li>
+              <li>Basic SEO tags, fast load &amp; Vercel deploy</li>
+              <li>Full source code + 7 days bug-fix support</li>
+            </ul>
+            <a class="btn btn-outline btn-block wa-link" data-wa="Hi Neeraj! I'm interested in the Animated Brand & D2C Website package." href="https://wa.me/919328310668" target="_blank" rel="noopener noreferrer">
+              Book on WhatsApp
+            </a>
+          </article>
+
+          <article class="card service-card featured reveal">
+            <div class="card-top">
+              <span class="service-tag tag-cyan">MOST POPULAR</span>
+              <span class="timeline">2–4 weeks</span>
+            </div>
+            <h3>Full-Stack MVP / Booking / SaaS App</h3>
+            <p class="card-desc">Complete production architecture with auth, database, role-based access, admin dashboard, and optional Android app.</p>
+            <div class="price-block">
+              <span class="price-prefix">Starting at</span>
+              <strong class="price-val" data-price-inr="₹49,999" data-price-usd="$649">₹49,999</strong>
+            </div>
+            <ul class="feature-list">
+              <li>Next.js + Tailwind Admin / Web Dashboard</li>
+              <li>Supabase or Firebase (Auth, DB, RLS, Storage)</li>
+              <li>Optional Expo React Native or Flutter Android app</li>
+              <li>Deployment, docs &amp; 14 days post-launch support</li>
+            </ul>
+            <a class="btn btn-primary btn-block wa-link" data-wa="Hi Neeraj! I'd like to discuss a Full-Stack MVP / Booking / SaaS App." href="https://wa.me/919328310668" target="_blank" rel="noopener noreferrer">
+              Discuss My MVP
+            </a>
+          </article>
+
+          <article class="card service-card reveal">
+            <div class="card-top">
+              <span class="service-tag tag-gold">HIGH-VALUE NICHE</span>
+              <span class="timeline">1–3 weeks</span>
+            </div>
+            <h3>Django / AI &amp; Odoo 18 ERP Modules</h3>
+            <p class="card-desc">Custom business workflows, ERP modules, role-based permissions, REST APIs, or AI-powered automation tailored to your operations.</p>
+            <div class="price-block">
+              <span class="price-prefix">Starting at</span>
+              <strong class="price-val" data-price-inr="₹24,999" data-price-usd="$329">₹24,999</strong>
+            </div>
+            <ul class="feature-list">
+              <li>Odoo 18 models, views, menus &amp; record rules</li>
+              <li>Django web portals &amp; resume/doc AI workflows</li>
+              <li>CSV imports, reporting &amp; third-party APIs</li>
+              <li>Clean install guide &amp; handover walkthrough</li>
+            </ul>
+            <a class="btn btn-outline btn-block wa-link" data-wa="Hi Neeraj! I need help with a Django / AI / Odoo 18 ERP project." href="https://wa.me/919328310668" target="_blank" rel="noopener noreferrer">
+              Get ERP / Python Quote
+            </a>
+          </article>
+        </div>
+
+        <div class="addon-bar reveal">
+          <span><strong>Need something smaller?</strong> Bug fixes, Vercel/GitHub Pages deployment, Firebase setup, or UI polish from <strong data-price-inr="₹2,499" data-price-usd="$35">₹2,499</strong>.</span>
+          <a class="wa-link inline-cta" data-wa="Hi Neeraj! I need a quick fix / small development task." href="https://wa.me/919328310668" target="_blank" rel="noopener noreferrer">Message me →</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Selected Work -->
+    <section class="section" id="work">
+      <div class="container">
+        <div class="section-head split-head reveal">
+          <div>
+            <span class="mono-label">02 / SELECTED WORK</span>
+            <h2>Real projects built across web, mobile &amp; ERP.</h2>
+          </div>
+          <div class="filter-bar" role="group" aria-label="Filter projects by category">
+            <button type="button" class="filter-btn active" data-filter="all">All</button>
+            <button type="button" class="filter-btn" data-filter="fullstack">Full-Stack</button>
+            <button type="button" class="filter-btn" data-filter="web">Web / UI</button>
+            <button type="button" class="filter-btn" data-filter="mobile">Mobile</button>
+            <button type="button" class="filter-btn" data-filter="erp">ERP / AI</button>
+          </div>
+        </div>
+
+        <div class="cards-grid cards-2" id="projectGrid">
+          <!-- ShaktiYatra -->
+          <article class="card project-card flagship reveal" data-category="fullstack mobile">
+            <div class="project-visual visual-cab">
+              <span class="visual-label">FLAGSHIP CASE STUDY</span>
+              <div class="visual-stat-row">
+                <div><strong>16</strong><span>SQL Tables</span></div>
+                <div><strong>2</strong><span>Mobile Apps</span></div>
+                <div><strong>RLS</strong><span>RBAC Auth</span></div>
+              </div>
+            </div>
+            <div class="project-body">
+              <div class="project-meta">
+                <span class="badge badge-cyan">Live Admin · White-Label</span>
+                <span class="mono-muted">Expo · Next.js · Supabase</span>
+              </div>
+              <h3>ShaktiYatra — Outstation Cab Booking Platform</h3>
+              <p>End-to-end chauffeur-driven booking system featuring Customer &amp; Driver Android apps (React Native + Expo + TypeScript), a Next.js + Tailwind Admin Dashboard, and a Supabase backend with atomic dispatch RPCs, Edge Functions, and FCM push notifications.</p>
+              <div class="project-actions">
+                <a class="btn btn-primary btn-sm" href="https://shaktiyatra-admin.vercel.app" target="_blank" rel="noopener noreferrer">Open Admin Demo ↗</a>
+                <a class="btn btn-outline btn-sm wa-link" data-wa="Hi Neeraj! I saw ShaktiYatra and would like to discuss a white-label booking app." href="https://wa.me/919328310668" target="_blank" rel="noopener noreferrer">Request White-Label Quote</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- SOLEFORM -->
+          <article class="card project-card reveal" data-category="web">
+            <div class="project-visual visual-sole">
+              <span class="visual-label">REACT + WEBGL + GSAP</span>
+              <div class="visual-title-big">SOLEFORM</div>
+            </div>
+            <div class="project-body">
+              <div class="project-meta">
+                <span class="badge">Public Repo</span>
+                <span class="mono-muted">React 18 · Vite 5 · OGL · GSAP</span>
+              </div>
+              <h3>SOLEFORM — Animated Footwear Showcase</h3>
+              <p>Premium dark brand website featuring an interactive WebGL Threads shader background, spring-animated BounceCards hero fan, filterable product grid, glassmorphism nav, and a multi-image product modal with color swatches and cart flow.</p>
+              <div class="project-actions">
+                <a class="btn btn-outline btn-sm" href="https://github.com/neeraj-2212/footwear-site" target="_blank" rel="noopener noreferrer">View GitHub ↗</a>
+                <a class="btn btn-ghost btn-sm wa-link" data-wa="Hi Neeraj! I want to buy or customize the SOLEFORM React website template." href="https://wa.me/919328310668" target="_blank" rel="noopener noreferrer">Get This Template</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Pennywise -->
+          <article class="card project-card reveal" data-category="fullstack web">
+            <div class="project-visual visual-penny">
+              <span class="visual-label">LIVE PWA DEMO</span>
+              <div class="visual-title-big">Pennywise</div>
+            </div>
+            <div class="project-body">
+              <div class="project-meta">
+                <span class="badge badge-green">Live</span>
+                <span class="mono-muted">JavaScript · Firebase · Firestore · PWA</span>
+              </div>
+              <h3>Pennywise — Cloud Personal Finance Tracker</h3>
+              <p>Minimal, offline-first installable PWA synced across phone and laptop. Includes phone + 6-digit PIN auth (no SMS billing needed), live Firestore sync, CSV import, monthly budget goals, category breakdowns, and strict per-user security rules.</p>
+              <div class="project-actions">
+                <a class="btn btn-primary btn-sm" href="https://neeraj-2212.github.io/Pennywise/" target="_blank" rel="noopener noreferrer">Open Live Demo ↗</a>
+                <a class="btn btn-ghost btn-sm" href="https://github.com/neeraj-2212/Pennywise" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Roadpay ERP -->
+          <article class="card project-card reveal" data-category="erp">
+            <div class="project-visual visual-erp">
+              <span class="visual-label">ODOO 18.0 MODULE</span>
+              <div class="visual-title-big">Roadpay ERP</div>
+            </div>
+            <div class="project-body">
+              <div class="project-meta">
+                <span class="badge badge-gold">ERP Showcase</span>
+                <span class="mono-muted">Python · Odoo 18 · XML · Security Rules</span>
+              </div>
+              <h3>Roadpay ERP — Toll Management Module</h3>
+              <p>Odoo 18.0 module for toll plaza operations built during training at BizzAppDev Systems Pvt. Ltd. (LGPL-3). Covers plaza, manager, operator, and transaction management views, sequences, security groups, and record rules. Showcased as proof of Odoo 18 capability.</p>
+              <div class="project-actions">
+                <a class="btn btn-outline btn-sm" href="https://github.com/neeraj-2212/Roadpay_ERP" target="_blank" rel="noopener noreferrer">View GitHub ↗</a>
+                <a class="btn btn-ghost btn-sm wa-link" data-wa="Hi Neeraj! I need custom Odoo 18 module development for my business." href="https://wa.me/919328310668" target="_blank" rel="noopener noreferrer">Hire for Odoo</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Job Search AI -->
+          <article class="card project-card reveal" data-category="fullstack erp">
+            <div class="project-visual visual-ai">
+              <span class="visual-label">DJANGO + AI</span>
+              <div class="visual-title-big">Job Search AI</div>
+            </div>
+            <div class="project-body">
+              <div class="project-meta">
+                <span class="badge">Public · 1 Fork</span>
+                <span class="mono-muted">Python · Django · HTML/CSS</span>
+              </div>
+              <h3>Job Search AI — Resume Analyzer &amp; Matcher</h3>
+              <p>Django web platform enabling candidates to upload resumes and receive AI-assisted job recommendations matched to their extracted skills and profile.</p>
+              <div class="project-actions">
+                <a class="btn btn-outline btn-sm" href="https://github.com/neeraj-2212/Job_Search_AI_DJANGO" target="_blank" rel="noopener noreferrer">View GitHub ↗</a>
+                <a class="btn btn-ghost btn-sm wa-link" data-wa="Hi Neeraj! I'm interested in the Job Search AI Django starter kit or a custom version." href="https://wa.me/919328310668" target="_blank" rel="noopener noreferrer">Buy / Customize</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Expense Tracker -->
+          <article class="card project-card reveal" data-category="mobile">
+            <div class="project-visual visual-mobile">
+              <span class="visual-label">FLUTTER + FIREBASE</span>
+              <div class="visual-title-big">TrackEasier</div>
+            </div>
+            <div class="project-body">
+              <div class="project-meta">
+                <span class="badge">Android / Flutter</span>
+                <span class="mono-muted">Dart · Flutter · Firestore · fl_chart</span>
+              </div>
+              <h3>TrackEasier — Mobile Budget &amp; Expense App</h3>
+              <p>Cross-platform Flutter budget tracker wired to Firebase Cloud Firestore, featuring interactive spending charts (<code>fl_chart</code>), Lottie animations, color-coded categories, and date/currency formatting.</p>
+              <div class="project-actions">
+                <a class="btn btn-outline btn-sm" href="https://github.com/neeraj-2212/expense-tracker" target="_blank" rel="noopener noreferrer">View GitHub ↗</a>
+                <a class="btn btn-ghost btn-sm wa-link" data-wa="Hi Neeraj! I need a Flutter / Android app built similar to TrackEasier." href="https://wa.me/919328310668" target="_blank" rel="noopener noreferrer">Build My App</a>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <p class="more-work-note reveal">
+          Also built: <strong>Azure AI Suite</strong> (private ASP.NET Core project with text summarizer, doc comparator, custom chatbot &amp; PDF-to-PPT), <strong>Flask DialoGPT Chatbot</strong>, <strong>Real Estate PHP</strong>, and <strong>Language Learning Android (Java)</strong>.
+          <a href="https://github.com/neeraj-2212?tab=repositories" target="_blank" rel="noopener noreferrer">See all 19 repos on GitHub ↗</a>
+        </p>
+      </div>
+    </section>
+
+    <!-- Ready-Made Projects Store -->
+    <section class="section section-alt" id="store">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="mono-label">03 / PROJECT STORE</span>
+          <h2>Buy ready-made starter kits &amp; save weeks of dev time.</h2>
+          <p>Clean source code + setup documentation delivered instantly after payment (UPI / Razorpay / Wise / Payoneer). Optional branding &amp; deployment add-on available.</p>
+        </div>
+
+        <div class="cards-grid cards-2">
+          <article class="card store-card reveal">
+            <div class="store-head">
+              <div>
+                <span class="mono-muted">REACT 18 · VITE · GSAP · OGL</span>
+                <h3>SOLEFORM — Animated Brand Storefront</h3>
+              </div>
+              <div class="store-price" data-price-inr="₹1,999" data-price-usd="$25">₹1,999</div>
+            </div>
+            <p class="card-desc">WebGL Threads background, BounceCards hero animation, filterable catalog, multi-image product modal &amp; cart UI. Ideal for footwear, apparel, or D2C brands.</p>
+            <div class="store-footer">
+              <span class="license-note">Full source + README + custom branding option</span>
+              <a class="btn btn-primary btn-sm wa-link" data-wa="Hi Neeraj! I want to buy the SOLEFORM React + WebGL Storefront template." data-store-item="soleform" href="https://wa.me/919328310668" target="_blank" rel="noopener noreferrer">Buy via WhatsApp</a>
+            </div>
+          </article>
+
+          <article class="card store-card reveal">
+            <div class="store-head">
+              <div>
+                <span class="mono-muted">HTML/CSS/JS · FIREBASE · PWA</span>
+                <h3>Pennywise — Finance PWA Starter Kit</h3>
+              </div>
+              <div class="store-price" data-price-inr="₹1,299" data-price-usd="$19">₹1,299</div>
+            </div>
+            <p class="card-desc">No-build-step offline-first expense tracker with phone+PIN auth, Firestore real-time sync, CSV import, monthly goals &amp; security rules included.</p>
+            <div class="store-footer">
+              <span class="license-note">Full source + Firebase setup guide</span>
+              <a class="btn btn-primary btn-sm wa-link" data-wa="Hi Neeraj! I want to buy the Pennywise Finance PWA Starter Kit." data-store-item="pennywise" href="https://wa.me/919328310668" target="_blank" rel="noopener noreferrer">Buy via WhatsApp</a>
+            </div>
+          </article>
+
+          <article class="card store-card reveal">
+            <div class="store-head">
+              <div>
+                <span class="mono-muted">PYTHON · DJANGO · AI MATCHING</span>
+                <h3>Job Search AI — Resume Analyzer Kit</h3>
+              </div>
+              <div class="store-price" data-price-inr="₹2,499" data-price-usd="$32">₹2,499</div>
+            </div>
+            <p class="card-desc">Ready-to-extend Django portal for resume upload, skill matching, and job recommendations. Great starting point for HR SaaS MVPs or capstone demos.</p>
+            <div class="store-footer">
+              <span class="license-note">Full source + setup guide + customization available</span>
+              <a class="btn btn-primary btn-sm wa-link" data-wa="Hi Neeraj! I want to buy the Job Search AI Django Starter Kit." data-store-item="jobsearch" href="https://wa.me/919328310668" target="_blank" rel="noopener noreferrer">Buy via WhatsApp</a>
+            </div>
+          </article>
+
+          <article class="card store-card store-highlight reveal">
+            <div class="store-head">
+              <div>
+                <span class="mono-muted">EXPO · NEXT.JS · SUPABASE</span>
+                <h3>White-Label Cab / Fleet Booking System</h3>
+              </div>
+              <div class="store-price" data-price-inr="From ₹59,999" data-price-usd="From $799">From ₹59,999</div>
+            </div>
+            <p class="card-desc">Custom-branded outstation cab or local fleet platform based on my ShaktiYatra architecture — Customer App, Driver App, Admin Web Panel &amp; Supabase backend.</p>
+            <div class="store-footer">
+              <span class="license-note">Branded to your business + deployment walkthrough</span>
+              <a class="btn btn-primary btn-sm wa-link" data-wa="Hi Neeraj! I want a quote for the White-Label Cab / Fleet Booking System." data-store-item="whitelabel" href="https://wa.me/919328310668" target="_blank" rel="noopener noreferrer">Request Quote</a>
+            </div>
+          </article>
+        </div>
+
+        <p class="store-note reveal">
+          Need custom features added to any kit? Add-on setup, rebranding, and hosting deployment available starting at <strong data-price-inr="₹2,999" data-price-usd="$39">₹2,999</strong>.
+        </p>
+      </div>
+    </section>
+
+    <!-- Process + FAQ -->
+    <section class="section" id="process">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="mono-label">04 / HOW IT WORKS</span>
+          <h2>Simple, transparent delivery from day one.</h2>
+        </div>
+
+        <div class="steps-grid">
+          <div class="step-card reveal">
+            <span class="step-num">01</span>
+            <h3>15-min WhatsApp Scope</h3>
+            <p>Share your goal, reference, or problem on WhatsApp. I reply with a clear feature list, timeline, and fixed INR or USD quote.</p>
+          </div>
+          <div class="step-card reveal">
+            <span class="step-num">02</span>
+            <h3>Milestone Build &amp; Previews</h3>
+            <p>50% advance to kick off (or marketplace escrow). You get live preview links at every milestone so there are zero surprises.</p>
+          </div>
+          <div class="step-card reveal">
+            <span class="step-num">03</span>
+            <h3>Deploy &amp; Full Handover</h3>
+            <p>Final 50% on approval. I deploy to your domain/server, hand over full source code + setup docs, and support post-launch fixes.</p>
+          </div>
+        </div>
+
+        <div class="faq-wrap reveal">
+          <details class="faq-item" open>
+            <summary>How do I pay from India or internationally?</summary>
+            <p>In India: <strong>UPI, Bank Transfer, or Razorpay</strong>. International clients: <strong>Wise, Payoneer, or invoice link</strong>. Marketplace escrow (Fiverr / Upwork / Contra) is also welcome.</p>
+          </details>
+          <details class="faq-item">
+            <summary>Do I get full ownership of the custom code I pay for?</summary>
+            <p>Yes. For all custom client builds, 100% of the repository, assets, and deployment access are transferred to you on final payment. Ready-made templates include a commercial single-project usage license (extended rights available on request).</p>
+          </details>
+          <details class="faq-item">
+            <summary>Can you customize one of your ready-made projects for my business?</summary>
+            <p>Absolutely. Buying a base template and paying for light branding/features is usually the fastest and cheapest way to launch in 2–5 days.</p>
+          </details>
+          <details class="faq-item">
+            <summary>What if I need changes after delivery?</summary>
+            <p>Every package includes 7–14 days of free bug-fix support after launch. Ongoing updates, hosting help, or new features can be billed per task or on a monthly retainer.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact / Quick Inquiry Builder -->
+    <section class="section section-alt" id="contact">
+      <div class="container contact-grid">
+        <div class="contact-copy reveal">
+          <span class="mono-label">05 / GET STARTED</span>
+          <h2>Have a project idea or want to buy a template?</h2>
+          <p>Skip long email threads — build your brief here and send it straight to my WhatsApp in one tap. I typically respond within a few hours.</p>
+          <div class="contact-details">
+            <a class="contact-pill wa-link" data-wa="Hi Neeraj! Connecting from your portfolio website." href="https://wa.me/919328310668" target="_blank" rel="noopener noreferrer">
+              <span class="pill-label">WhatsApp (Preferred)</span>
+              <strong>+91 93283 10668</strong>
+            </a>
+            <a class="contact-pill" href="https://github.com/neeraj-2212" target="_blank" rel="noopener noreferrer">
+              <span class="pill-label">GitHub</span>
+              <strong>github.com/neeraj-2212 ↗</strong>
+            </a>
+          </div>
+          <p class="payment-strip">Accepted: UPI · Bank Transfer · Razorpay · Wise · Payoneer · Escrow</p>
+        </div>
+
+        <form class="card inquiry-form reveal" id="inquiryForm">
+          <h3>Quick WhatsApp Brief</h3>
+          <div class="field">
+            <label for="inqType">What do you need?</label>
+            <select id="inqType" name="inqType">
+              <option value="Animated Brand / D2C Website">Animated Brand / D2C Website</option>
+              <option value="Full-Stack MVP / Booking / SaaS App">Full-Stack MVP / Booking / SaaS App</option>
+              <option value="Odoo 18 ERP / Django / AI Module">Odoo 18 ERP / Django / AI Module</option>
+              <option value="Flutter / React Native Mobile App">Flutter / React Native Mobile App</option>
+              <option value="Buy a Ready-Made Project Template">Buy a Ready-Made Project Template</option>
+              <option value="Bug Fix / Deployment / Small Task">Bug Fix / Deployment / Small Task</option>
+            </select>
+          </div>
+          <div class="field-row">
+            <div class="field">
+              <label for="inqBudget">Estimated Budget (<span id="budgetCurrLabel">INR</span>)</label>
+              <select id="inqBudget" name="inqBudget"></select>
+            </div>
+            <div class="field">
+              <label for="inqTimeline">Target Timeline</label>
+              <select id="inqTimeline" name="inqTimeline">
+                <option value="ASAP (this week)">ASAP (this week)</option>
+                <option value="1–2 weeks">1–2 weeks</option>
+                <option value="3–4 weeks">3–4 weeks</option>
+                <option value="Flexible">Flexible</option>
+              </select>
+            </div>
+          </div>
+          <div class="field">
+            <label for="inqName">Your Name</label>
+            <input id="inqName" name="inqName" type="text" placeholder="e.g. Rohan / Founder at Acme" />
+          </div>
+          <div class="field">
+            <label for="inqMsg">Project Details</label>
+            <textarea id="inqMsg" name="inqMsg" rows="3" placeholder="Tell me briefly what you want to build or customize..."></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary btn-block btn-lg">
+            Send Brief on WhatsApp →
+          </button>
+          <p class="form-note">Opens WhatsApp with your message pre-filled — no account needed here.</p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>© <span id="year">2026</span> Neeraj Suhanda. Built for speed &amp; clarity.</p>
+      <div class="footer-links">
+        <a href="https://github.com/neeraj-2212" target="_blank" rel="noopener noreferrer">GitHub</a>
+        <a href="https://neeraj-2212.github.io/Pennywise/" target="_blank" rel="noopener noreferrer">Pennywise Live</a>
+        <a class="wa-link" data-wa="Hi Neeraj! Reached out via your portfolio footer." href="https://wa.me/919328310668" target="_blank" rel="noopener noreferrer">WhatsApp</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Floating WhatsApp Button -->
+  <a class="wa-float wa-link" data-wa="Hi Neeraj! I have a quick question about your services/projects." href="https://wa.me/919328310668" target="_blank" rel="noopener noreferrer" aria-label="Chat with Neeraj on WhatsApp">
+    <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.52 3.48A11.86 11.86 0 0 0 12.06 0C5.47 0 .11 5.36.11 11.95c0 2.11.55 4.17 1.6 5.99L0 24l6.23-1.63a11.93 11.93 0 0 0 5.82 1.48h.01c6.59 0 11.95-5.36 11.95-11.95 0-3.19-1.24-6.19-3.49-8.42zM12.06 21.8h-.01a9.9 9.9 0 0 1-5.04-1.38l-.36-.21-3.7.97.99-3.6-.23-.37a9.87 9.87 0 0 1-1.52-5.26c0-5.46 4.44-9.9 9.91-9.9 2.65 0 5.14 1.03 7.01 2.91a9.84 9.84 0 0 1 2.9 7.01c0 5.46-4.44 9.83-9.95 9.83zm5.43-7.4c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.16-.17.2-.35.22-.64.07-.3-.15-1.26-.46-2.39-1.48-.88-.79-1.48-1.76-1.65-2.06-.17-.3-.02-.46.13-.6.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.07-.15-.67-1.61-.92-2.2-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48 0 1.46 1.07 2.88 1.21 3.08.15.2 2.1 3.21 5.08 4.5.71.31 1.26.49 1.69.63.71.22 1.36.19 1.87.12.57-.08 1.76-.72 2.01-1.41.25-.7.25-1.29.17-1.42-.07-.12-.27-.2-.57-.35z"/></svg>
+    <span>Chat on WhatsApp</span>
+  </a>
+
+  <script src="app.js"></script>
+</body>
+</html>

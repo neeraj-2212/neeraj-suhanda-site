@@ -4,9 +4,9 @@ const CONFIG = {
   // Optional: paste Gumroad / Lemon Squeezy / Razorpay checkout URLs later
   // e.g. checkoutLinks: { soleform: "https://yourname.gumroad.com/l/soleform" }
   checkoutLinks: {
-    soleform: "",
-    pennywise: "",
-    jobsearch: "",
+    soleform: "https://neerajsuhanda.gumroad.com/l/soleform",
+    pennywise: "https://neerajsuhanda.gumroad.com/l/pennywise",
+    jobsearch: "https://neerajsuhanda.gumroad.com/l/jobsearch",
     whitelabel: ""
   },
   budgets: {
